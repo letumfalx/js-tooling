@@ -1,0 +1,34 @@
+{
+  "name": "@letumfalx/tsconfig",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Contains base tsconfig files.",
+  "author": {
+    "name": "letum",
+    "email": "dletumfalx@gmail.com",
+    "url": "https://github.com/letumfalx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letumfalx/js-utils.git",
+    "directory": "packages/tsconfig"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "./base.json",
+    "./browser.json",
+    "./webworker.json"
+  ],
+  "main": "./base.json",
+  "exports": {
+    ".": "./base.json",
+    "./base.json": "./base.json",
+    "./browser.json": "./browser.json",
+    "./webworker.json": "./webworker.json"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.0"
+  }
+}
