@@ -2,7 +2,7 @@
   "name": "@letumfalx/eslint-config",
   "version": "0.0.0",
   "type": "module",
-  "description": "Contains base eslint config files.",
+  "description": "Shared ESLint configurations and rulesets.",
   "author": {
     "name": "letum",
     "email": "dletumfalx@gmail.com",
@@ -10,9 +10,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/letumfalx/js-utils.git",
+    "url": "git+https://github.com/letumfalx/js-tooling.git",
     "directory": "packages/eslint-config"
   },
+  "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
