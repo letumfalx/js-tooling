@@ -2,7 +2,7 @@
   "name": "@letumfalx/tsconfig",
   "version": "0.0.0",
   "type": "module",
-  "description": "Contains base tsconfig files.",
+  "description": "Extensible base TypeScript configurations.",
   "author": {
     "name": "letum",
     "email": "dletumfalx@gmail.com",
@@ -10,9 +10,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/letumfalx/js-utils.git",
+    "url": "git+https://github.com/letumfalx/js-tooling.git",
     "directory": "packages/tsconfig"
   },
+  "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
