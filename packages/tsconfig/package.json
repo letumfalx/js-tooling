@@ -30,6 +30,6 @@
     "./webworker.json": "./webworker.json"
   },
   "peerDependencies": {
-    "typescript": "^6.0.0"
+    "typescript": "^6.0.3"
   }
 }
