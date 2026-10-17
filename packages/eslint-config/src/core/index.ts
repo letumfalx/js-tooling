@@ -1,3 +1,3 @@
-export * from "./coreConfig";
-export * from "./globalsConfig";
-export * from "./coreConfigRuleOverrides";
+export * from "./coreConfig.js";
+export * from "./globalsConfig.js";
+export * from "./coreConfigRuleOverrides.js";

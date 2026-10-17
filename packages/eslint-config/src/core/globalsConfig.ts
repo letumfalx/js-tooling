@@ -1,7 +1,7 @@
 import { conform } from "@ionic/utils-array";
 import type { Linter } from "eslint";
 import globals from "globals";
-import { withFilesOption } from "../utils";
+import { withFilesOption } from "../utils.js";
 
 export type GlobalsConfigOptions = {
   /** The file/s where to set this configuration. */

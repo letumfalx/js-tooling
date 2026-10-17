@@ -3,7 +3,7 @@ import js from "@eslint/js";
 import { conform } from "@ionic/utils-array";
 import typescript from "typescript-eslint";
 import { setProperty } from "dot-prop";
-import { CORE_CONFIG_RULE_OVERRIDES } from "./coreConfigRuleOverrides";
+import { CORE_CONFIG_RULE_OVERRIDES } from "./coreConfigRuleOverrides.js";
 
 export type CoreConfigOptions = {
   /**
