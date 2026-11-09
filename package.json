@@ -17,12 +17,17 @@
   ],
   "scripts": {
     "changesets": "bunx @changesets/cli",
+    "lint:check": "eslint --max-warnings=0 .",
+    "lint:fix": "eslint --max-warnings=0 --fix .",
     "format:check": "prettier --check .",
     "format:fix": "prettier --write .",
     "prepare": "husky"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
+    "@letumfalx/eslint-config": "workspace:^",
+    "@types/node": "^26.6.6",
+    "eslint": "^10.14.0",
     "husky": "^9.1.7",
     "prettier": "^3.9.10",
     "prettier-plugin-jsdoc": "^1.8.1",
