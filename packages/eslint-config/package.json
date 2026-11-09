@@ -20,17 +20,18 @@
   "files": [
     "dist"
   ],
-  "main": "./dist/core/index.js",
   "exports": {
-    ".": "./dist/core/index.js",
-    "./core": "./dist/core/index.js"
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./core": {
+      "import": "./dist/core.mjs",
+      "require": "./dist/core.cjs"
+    }
   },
   "scripts": {
-    "prebuild": "rimraf dist",
-    "build": "tsc --project tsconfig.build.json",
-    "lint:check": "eslint .",
-    "lint:fix": "eslint --fix .",
-    "test": "npm-run-all2 --parallel lint:check type:check",
+    "build": "tsdown",
     "type:check": "tsc --noEmit"
   },
   "peerDependencies": {
@@ -48,10 +49,11 @@
     "@letumfalx/tsconfig": "workspace:*",
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/node": "^26.6.5",
-    "jiti": "^2.7.0",
-    "npm-run-all2": "^9.0.3",
-    "rimraf": "^6.1.3",
+    "tsdown": "^0.23.7",
     "type-fest": "^5.10.0",
     "typescript": "^6.0.3"
-  }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts"
 }
