@@ -3,11 +3,22 @@
   "tasks": {
     "build": {
       "cache": true,
-      "dependsOn": ["^build"]
+      "dependsOn": ["^build"],
+      "outputs": ["dist/**"]
     },
-    "lint:check": {
+    "//#lint:check": {
+      "cache": true
+    },
+    "//#lint:lint": {
+      "cache": true
+    },
+    "//#eslint:check": {
       "cache": true,
-      "dependsOn": ["^build"]
+      "dependsOn": ["@letumfalx/eslint-config#build"]
+    },
+    "//#eslint:lint": {
+      "cache": true,
+      "dependsOn": ["@letumfalx/eslint-config#build"]
     },
     "test": {
       "cache": true,
