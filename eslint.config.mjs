@@ -7,6 +7,7 @@ export default defineConfig([
     allowDefaultProjectPaths: [
       "eslint.config.mjs",
       "packages/eslint-config/tsdown.config.ts",
+      "packages/js-utils/tsdown.config.ts",
     ],
     ts: "strictTypeChecked",
     // eslint-disable-next-line @typescript-eslint/no-unsafe-assignment

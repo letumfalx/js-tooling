@@ -6,11 +6,11 @@ This monorepo contains reusable, framework-agnostic utilities, shared configurat
 
 ## 📦 Packages
 
-| Package                                                | Description                                        | Version                                                                                                                             |
-| :----------------------------------------------------- | :------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
-| [`@letumfalx/eslint-config`](./packages/eslint-config) | Shared ESLint configurations and rulesets.         | [![npm version](https://img.shields.io/npm/v/@letumfalx/eslint-config.svg)](https://www.npmjs.com/package/@letumfalx/eslint-config) |
-| [`@letumfalx/tsconfig`](./packages/tsconfig)           | Extensible base TypeScript configurations.         | [![npm version](https://img.shields.io/npm/v/@letumfalx/tsconfig.svg)](https://www.npmjs.com/package/@letumfalx/tsconfig)           |
-| [`@letumfalx/js-utils`](./packages/js-utils)           | Framework-agnostic vanilla JS/TS helper functions. | [![npm version](https://img.shields.io/npm/v/@letumfalx/js-utils.svg)](https://www.npmjs.com/package/@letumfalx/js-utils)           |
+| Package                                                | Description                                | Version                                                                                                                             |
+| :----------------------------------------------------- | :----------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------- |
+| [`@letumfalx/eslint-config`](./packages/eslint-config) | Shared ESLint configurations and rulesets. | [![npm version](https://img.shields.io/npm/v/@letumfalx/eslint-config.svg)](https://www.npmjs.com/package/@letumfalx/eslint-config) |
+| [`@letumfalx/tsconfig`](./packages/tsconfig)           | Extensible base TypeScript configurations. | [![npm version](https://img.shields.io/npm/v/@letumfalx/tsconfig.svg)](https://www.npmjs.com/package/@letumfalx/tsconfig)           |
+| [`@letumfalx/js-utils`](./packages/js-utils)           | Framework-agnostic JS/TS helper functions. | [![npm version](https://img.shields.io/npm/v/@letumfalx/js-utils.svg)](https://www.npmjs.com/package/@letumfalx/js-utils)           |
 
 ---
 

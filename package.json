@@ -1,6 +1,6 @@
 {
   "name": "js-tooling",
-  "packageManager": "bun@1.3.14",
+  "packageManager": "bun@1.4.4",
   "private": true,
   "license": "MIT",
   "author": {
@@ -16,12 +16,15 @@
     "packages/*"
   ],
   "scripts": {
+    "build": "turbo build",
     "changesets": "bunx @changesets/cli",
     "lint:check": "eslint --max-warnings=0 .",
     "lint:fix": "eslint --max-warnings=0 --fix .",
     "format:check": "prettier --check .",
     "format:fix": "prettier --write .",
-    "prepare": "husky"
+    "prepare": "husky",
+    "test": "turbo test",
+    "type:check": "turbo type:check"
   },
   "devDependencies": {
     "@changesets/cli": "^3.0.3",
@@ -31,6 +34,7 @@
     "husky": "^9.1.7",
     "prettier": "^3.9.10",
     "prettier-plugin-jsdoc": "^1.8.1",
-    "prettier-plugin-organize-imports": "^4.3.0"
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "turbo": "^2.11.10"
   }
 }

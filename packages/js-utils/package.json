@@ -1,0 +1,59 @@
+{
+  "name": "@letumfalx/js-utils",
+  "version": "0.0.0",
+  "type": "module",
+  "description": "Framework-agnostic JS/TS helper functions.",
+  "author": {
+    "name": "letum",
+    "email": "dletumfalx@gmail.com",
+    "url": "https://github.com/letumfalx"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letumfalx/js-tooling.git",
+    "directory": "packages/js-utils"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.cts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.cjs"
+    },
+    "./array": {
+      "import": "./dist/array.mjs",
+      "require": "./dist/array.cjs"
+    },
+    "./grammar": {
+      "import": "./dist/grammar.mjs",
+      "require": "./dist/grammar.cjs"
+    },
+    "./number": {
+      "import": "./dist/number.mjs",
+      "require": "./dist/number.cjs"
+    },
+    "./types": {
+      "import": "./dist/types.mjs",
+      "require": "./dist/types.cjs"
+    }
+  },
+  "scripts": {
+    "build": "tsdown",
+    "type:check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@letumfalx/tsconfig": "workspace:^",
+    "@total-typescript/ts-reset": "^0.6.1",
+    "tsdown": "^0.23.7",
+    "type-fest": "^5.10.0",
+    "typescript": "^6.0.3"
+  }
+}
