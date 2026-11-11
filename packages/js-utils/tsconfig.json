@@ -1,0 +1,7 @@
+{
+  "extends": "@letumfalx/tsconfig",
+  "compilerOptions": {
+    "rootDir": "."
+  },
+  "include": ["src/**/*.ts"]
+}
