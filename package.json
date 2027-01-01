@@ -29,14 +29,14 @@
     "type:check": "turbo type:check"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
+    "@changesets/cli": "^3.2.0",
     "@letumfalx/eslint-config": "workspace:^",
-    "@types/node": "^26.6.6",
-    "eslint": "^10.14.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
-    "prettier": "^3.9.10",
-    "prettier-plugin-jsdoc": "^1.8.1",
+    "prettier": "^3.10.3",
+    "prettier-plugin-jsdoc": "^1.11.1",
     "prettier-plugin-organize-imports": "^4.3.0",
-    "turbo": "^2.11.10"
+    "turbo": "^2.11.19"
   }
 }
